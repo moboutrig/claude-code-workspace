@@ -1,0 +1,27 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(/home/mohammed/claude-code-workspace/.venv/bin/python3:*)",
+      "Bash(yt-dlp:*)",
+      "Bash(/home/mohammed/claude-code-workspace/.venv/bin/instaloader:*)",
+      "Bash(which instaloader:*)",
+      "Bash(instaloader:*)",
+      "WebSearch",
+      "WebFetch(domain:docs.anthropic.com)",
+      "WebFetch(domain:mudrex.com)",
+      "WebFetch(domain:coinspectator.com)",
+      "WebFetch(domain:coinmarketcap.com)",
+      "WebFetch(domain:blockchainmagazine.net)",
+      "WebFetch(domain:www.bitget.com)",
+      "WebFetch(domain:fortune.com)",
+      "WebFetch(domain:www.openpr.com)",
+      "WebFetch(domain:www.coindesk.com)",
+      "Bash(which node:*)",
+      "Bash(gh auth:*)",
+      "Bash(tail:*)",
+      "Bash(/home/mohammed/.local/bin/gh auth:*)",
+      "Bash(git init:*)",
+      "Bash(git config:*)"
+    ]
+  }
+}
